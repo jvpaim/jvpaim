@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer em início de carreira · Desenvolvedor Web (JavaScript · Node.js · MySQL)</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jvpaim/">
+  <a href="https://jvpaim.github.io/PortifolioJoaoVictor/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Em+busca+da+minha+primeira+vaga+como+Software+Engineer;Fundador+da+Paim+Software;Estudante+de+Engenharia+de+Software+na+UCSal;Sites+no+ar+para+clientes+reais" alt="Em busca da minha primeira vaga como Software Engineer" />
   </a>
 </p>
@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jvpaim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jvmpsilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://viviane-primitz-cardapio.vercel.app/"><img src="https://img.shields.io/badge/Projeto%20no%20ar-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Projeto no ar" /></a>
+  <a href="https://jvpaim.github.io/PortifolioJoaoVictor/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
 </p>
 
 ## 🙋 Sobre mim
